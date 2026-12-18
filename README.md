@@ -186,10 +186,6 @@ Colab and uv.
 
 The technical write-up goes through every caveat in detail.
 
-## Reproducibility
-
-Set B's reviewed payload file is frozen by hash, and a test checks that it still matches.
-Frozen payload file SHA-256: `4e0ce9d919601a4e5c0f827e4db97b0407a0fae53d4058c47df2e2b50c13cb17`
 
 ## Credits
 
