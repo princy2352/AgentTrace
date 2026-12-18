@@ -1,0 +1,5 @@
+# Local CPU work: dataset building, set B replay, tests, report.
+# AgentDojo itself is installed from the pinned checkout:
+#   bash scripts/fetch_agentdojo.sh && uv pip install ./third_party/agentdojo
+transformers>=4.51  # tokenizer only, for scripts/check_token_lengths.py (no PyTorch needed)
+jinja2              # chat templates

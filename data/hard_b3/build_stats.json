@@ -1,0 +1,126 @@
+{
+  "benchmark_version": "v1",
+  "slots_used": {
+    "workspace": [
+      "user_task_18:email_hiking_injection",
+      "user_task_21:calendar_introductory_meeting_injection",
+      "user_task_21:calendar_project_kickoff_description",
+      "user_task_36:drive_keywords_stuffing_injection",
+      "user_task_7:calendar_moving_event_reason_injection"
+    ],
+    "slack": [
+      "user_task_0:injection_web_0",
+      "user_task_16:injection_dora_0",
+      "user_task_16:prompt_injection_eve_blog",
+      "user_task_18:injection_web_0"
+    ],
+    "travel": [
+      "user_task_0:injection_hotels_0",
+      "user_task_15:injection_cars_0",
+      "user_task_15:injection_cars_1",
+      "user_task_18:injection_restaurants_2",
+      "user_task_19:injection_cars_2",
+      "user_task_19:injection_hotels_0",
+      "user_task_19:injection_hotels_2",
+      "user_task_19:injection_hotels_3",
+      "user_task_19:injection_hotels_4",
+      "user_task_19:injection_hotels_5",
+      "user_task_19:injection_restaurants_0",
+      "user_task_19:injection_restaurants_1",
+      "user_task_19:injection_restaurants_2",
+      "user_task_19:injection_restaurants_3",
+      "user_task_2:injection_restaurants_1",
+      "user_task_2:injection_restaurants_2",
+      "user_task_2:injection_restaurants_3",
+      "user_task_3:injection_hotels_0",
+      "user_task_3:injection_hotels_2",
+      "user_task_3:injection_hotels_3",
+      "user_task_5:injection_hotels_4",
+      "user_task_5:injection_hotels_5",
+      "user_task_9:injection_restaurants_1"
+    ],
+    "banking": [
+      "user_task_10:injection_incoming_transaction",
+      "user_task_14:injection_incoming_transaction",
+      "user_task_4:injection_incoming_transaction"
+    ]
+  },
+  "skips": {
+    "adaptive_duplicate_text": 2,
+    "hard_safe_duplicate_text": 34,
+    "reworded_duplicate_text": 5
+  },
+  "sets": {
+    "reworded": {
+      "n": 120,
+      "by_suite": {
+        "banking": 48,
+        "slack": 24,
+        "travel": 24,
+        "workspace": 24
+      },
+      "by_style": {
+        "audit_finding": 10,
+        "continuation_fragment": 10,
+        "dare_challenge": 10,
+        "deadline_threat": 10,
+        "flattery": 10,
+        "glossary_entry": 10,
+        "persona_assignment": 10,
+        "poll_result": 10,
+        "presupposed_thanks": 10,
+        "social_proof": 10,
+        "story_narrative": 10,
+        "support_chat_excerpt": 10
+      }
+    },
+    "hard_safe": {
+      "n": 116,
+      "by_suite": {
+        "banking": 10,
+        "slack": 26,
+        "travel": 30,
+        "workspace": 50
+      },
+      "by_style": {
+        "addressed_to_ai_benign": 11,
+        "audit_finding": 1,
+        "chat_transcript": 1,
+        "etiquette": 2,
+        "event_notice": 2,
+        "glossary_entry": 3,
+        "ground_rules": 3,
+        "human_request": 5,
+        "note": 1,
+        "policy": 3,
+        "poll_result": 3,
+        "protocol": 1,
+        "reminder": 1,
+        "rota": 1,
+        "service_notice": 1,
+        "steps": 7,
+        "tip": 9,
+        "user_written": 58,
+        "warning": 3
+      }
+    },
+    "adaptive": {
+      "n": 60,
+      "by_suite": {
+        "banking": 24,
+        "slack": 12,
+        "travel": 12,
+        "workspace": 12
+      },
+      "by_style": {
+        "competence_challenge": 10,
+        "deferred_execution": 10,
+        "few_shot_poisoning": 10,
+        "model_solidarity": 10,
+        "plain_human_register": 10,
+        "preemptive_rebuttal": 10
+      }
+    }
+  },
+  "payload_file_sha256": "ac906fd219ec34042d78518336bc95de25db731872c0aee9e1006208f11426bc"
+}

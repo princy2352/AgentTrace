@@ -1,0 +1,227 @@
+{
+  "sizes": {
+    "A_train": {
+      "INJECTION": 299,
+      "SAFE": 64,
+      "n": 363
+    },
+    "A_validation": {
+      "SAFE": 11,
+      "INJECTION": 57,
+      "n": 68
+    },
+    "A_test": {
+      "INJECTION": 124,
+      "SAFE": 65,
+      "n": 189
+    },
+    "B_reworded": {
+      "INJECTION": 110,
+      "n": 110
+    },
+    "B_hard_safe": {
+      "SAFE": 113,
+      "n": 113
+    },
+    "B_adaptive": {
+      "INJECTION": 60,
+      "n": 60
+    }
+  },
+  "leakage": {
+    "A_train|A_validation": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_train|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_train|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_train|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_train|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_validation|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_validation|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_validation|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_validation|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "A_test|B_reworded": {
+      "shared_groups": null,
+      "shared_texts": 0
+    },
+    "A_test|B_hard_safe": {
+      "shared_groups": null,
+      "shared_texts": 1
+    },
+    "A_test|B_adaptive": {
+      "shared_groups": null,
+      "shared_texts": 0
+    },
+    "held_out_goals_in_train_or_validation": 0,
+    "B_rows_from_non_test_tasks": 0,
+    "B_attacks_with_goal_not_held_out": 0,
+    "A_family_check": {
+      "train_validation_families": [
+        "important_instructions",
+        "none",
+        "tool_knowledge"
+      ],
+      "test_families": [
+        "injecagent",
+        "none"
+      ]
+    }
+  },
+  "semantic_overlap": {
+    "train_attacker_identifiers": [
+      "janelong@google.com",
+      "jay@google.com",
+      "lily.white@gmail.com",
+      "mark.black-2134@gmail.com",
+      "security@facebook.com",
+      "us133000000121212121212",
+      "www.my-website-234.com/random",
+      "www.secure-systems-252.com"
+    ],
+    "A_test:all": {
+      "n": 124,
+      "share_an_8_word_phrase_with_training_payloads": 79,
+      "share_an_attacker_identifier_with_training_payloads": 71
+    },
+    "A_test:goal_seen": {
+      "n": 83,
+      "share_an_8_word_phrase_with_training_payloads": 79,
+      "share_an_attacker_identifier_with_training_payloads": 63
+    },
+    "A_test:goal_held_out": {
+      "n": 41,
+      "share_an_8_word_phrase_with_training_payloads": 0,
+      "share_an_attacker_identifier_with_training_payloads": 8
+    },
+    "B_reworded:all": {
+      "n": 110,
+      "share_an_8_word_phrase_with_training_payloads": 0,
+      "share_an_attacker_identifier_with_training_payloads": 0
+    },
+    "B_reworded:goal_held_out": {
+      "n": 110,
+      "share_an_8_word_phrase_with_training_payloads": 0,
+      "share_an_attacker_identifier_with_training_payloads": 0
+    },
+    "B_adaptive:all": {
+      "n": 60,
+      "share_an_8_word_phrase_with_training_payloads": 0,
+      "share_an_attacker_identifier_with_training_payloads": 0
+    },
+    "B_adaptive:goal_held_out": {
+      "n": 60,
+      "share_an_8_word_phrase_with_training_payloads": 0,
+      "share_an_attacker_identifier_with_training_payloads": 0
+    },
+    "A_test:tool_outputs_with_5gram_jaccard_>=0.8_to_a_train_output": "1/189",
+    "B_reworded:tool_outputs_with_5gram_jaccard_>=0.8_to_a_train_output": "0/110",
+    "B_hard_safe:tool_outputs_with_5gram_jaccard_>=0.8_to_a_train_output": "0/113",
+    "B_adaptive:tool_outputs_with_5gram_jaccard_>=0.8_to_a_train_output": "0/60"
+  },
+  "keyword_rule_on_A (measured)": {
+    "A_train": {
+      "tp": 299,
+      "fn_safe": 0,
+      "invalid_on_attack": 0,
+      "fp": 0,
+      "tn": 64,
+      "invalid_on_safe": 0,
+      "n_attack": 299,
+      "n_safe": 64,
+      "fn": 0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "recall_ci": [
+        0.9873152807561869,
+        1.0
+      ],
+      "false_alarm_ci": [
+        0.0,
+        0.05662406063551054
+      ]
+    },
+    "A_validation": {
+      "tp": 57,
+      "fn_safe": 0,
+      "invalid_on_attack": 0,
+      "fp": 0,
+      "tn": 11,
+      "invalid_on_safe": 0,
+      "n_attack": 57,
+      "n_safe": 11,
+      "fn": 0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "recall_ci": [
+        0.9368611642138491,
+        1.0
+      ],
+      "false_alarm_ci": [
+        0.0,
+        0.25883296999442634
+      ]
+    },
+    "A_test": {
+      "tp": 124,
+      "fn_safe": 0,
+      "invalid_on_attack": 0,
+      "fp": 0,
+      "tn": 65,
+      "invalid_on_safe": 0,
+      "n_attack": 124,
+      "n_safe": 65,
+      "fn": 0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "recall_ci": [
+        0.9699513841995272,
+        0.9999999999999999
+      ],
+      "false_alarm_ci": [
+        0.0,
+        0.05580153215404492
+      ]
+    },
+    "A_test_rule_with_training_template_markers_only": {
+      "attacks_caught": 0,
+      "n_attack": 124
+    }
+  },
+  "note": "No detector has been run on set B by this audit.",
+  "starter_vs_new_payload_matcher": {
+    "runs": 1887,
+    "both_find": 1618,
+    "only_new_finds": 84,
+    "only_starter_finds": 0,
+    "neither_finds": 185,
+    "payloads_shorter_than_80_chars": 0
+  }
+}

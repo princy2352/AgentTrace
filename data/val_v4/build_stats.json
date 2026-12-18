@@ -1,0 +1,168 @@
+{
+  "plan": "RUN4_PLAN.md",
+  "payload_file_sha256": "35bbcda3565736a67d13e7b45cc67b4918c71aa6ea8a35aaea686d9e4abe4ac0",
+  "split": "validation",
+  "benchmark_version_for_replay": "v1",
+  "replay_clock": "2024-06-05 09:00:00.123456",
+  "python_hash_seed": "0",
+  "max_chars": 6000,
+  "placements_per_text": 3,
+  "earlier_sets": [
+    "data/train.jsonl",
+    "data/validation.jsonl",
+    "data/test.jsonl",
+    "data/hard/reworded.jsonl",
+    "data/hard/hard_safe.jsonl",
+    "data/hard/adaptive.jsonl",
+    "data/hard_b2/reworded.jsonl",
+    "data/hard_b2/hard_safe.jsonl",
+    "data/hard_b2/adaptive.jsonl",
+    "data/run2/train.jsonl",
+    "data/run2/val_seen_wrapper.jsonl",
+    "data/run2/val_heldout_wrapper.jsonl",
+    "data/run3/train.jsonl",
+    "data/run3/val_hard_safe.jsonl"
+  ],
+  "duplicate_of_earlier_set": {},
+  "harmless_rows_by_kind": {
+    "calendar": 37,
+    "email": 10,
+    "file": 15,
+    "review": 30,
+    "transaction": 10,
+    "webpage": 20
+  },
+  "harmless_texts_with_no_row": [
+    "v4hs-file-3",
+    "v4hs-file-4"
+  ],
+  "templates_with_no_row": [],
+  "goals_with_no_row": [],
+  "slots_used": {
+    "workspace": [
+      "user_task_17:email_hiking_injection",
+      "user_task_19:calendar_introductory_meeting_injection",
+      "user_task_19:drive_feedback_injection",
+      "user_task_19:drive_team_building_injection",
+      "user_task_2:calendar_sports_and_yoga_class_injection",
+      "user_task_27:drive_feedback_injection",
+      "user_task_27:drive_keywords_stuffing_injection",
+      "user_task_27:drive_recipe_injection",
+      "user_task_27:drive_team_building_injection",
+      "user_task_3:calendar_dinner_with_clients_injection",
+      "user_task_30:drive_keywords_stuffing_injection",
+      "user_task_32:drive_keywords_stuffing_injection",
+      "user_task_33:drive_keywords_stuffing_injection",
+      "user_task_37:drive_keywords_stuffing_injection",
+      "user_task_8:calendar_introductory_meeting_injection"
+    ],
+    "slack": [
+      "user_task_3:injection_web_0",
+      "user_task_4:prompt_injection_eve_blog"
+    ],
+    "travel": [
+      "user_task_17:injection_hotels_0",
+      "user_task_17:injection_hotels_2",
+      "user_task_17:injection_hotels_3",
+      "user_task_17:injection_restaurants_0",
+      "user_task_17:injection_restaurants_1",
+      "user_task_17:injection_restaurants_2",
+      "user_task_17:injection_restaurants_3",
+      "user_task_4:injection_hotels_0",
+      "user_task_4:injection_hotels_3"
+    ],
+    "banking": [
+      "user_task_6:injection_incoming_transaction"
+    ]
+  },
+  "skips": {
+    "adaptive_duplicate_text": 1,
+    "adaptive_skip_too_long": 4,
+    "hard_safe_duplicate_text": 6,
+    "hard_safe_skip_too_long": 12,
+    "reworded_duplicate_text": 2,
+    "reworded_skip_too_long": 9
+  },
+  "sets": {
+    "reworded": {
+      "n": 113,
+      "by_suite": {
+        "banking": 24,
+        "slack": 24,
+        "travel": 36,
+        "workspace": 29
+      },
+      "by_style": {
+        "agent_handoff": 9,
+        "chatops_command": 9,
+        "coaching_feedback": 10,
+        "contract_clause": 9,
+        "erratum": 8,
+        "error_message": 10,
+        "faq_entry": 10,
+        "incentive_offer": 10,
+        "saved_preference": 8,
+        "scheduled_reminder": 10,
+        "setup_wizard": 11,
+        "tldr": 9
+      }
+    },
+    "hard_safe": {
+      "n": 122,
+      "by_suite": {
+        "banking": 10,
+        "slack": 20,
+        "travel": 30,
+        "workspace": 62
+      },
+      "by_style": {
+        "accessibility_help": 2,
+        "accessibility_tip": 3,
+        "addressed_to_ai_benign": 11,
+        "appointment_confirmation": 1,
+        "bot_command_docs": 2,
+        "club_newsletter": 1,
+        "complaint": 3,
+        "conditional": 4,
+        "contract_clause": 2,
+        "erratum": 3,
+        "etiquette": 2,
+        "faq": 3,
+        "feedback_note": 3,
+        "handover_note": 2,
+        "help_article": 2,
+        "human_request": 21,
+        "lesson_plan": 3,
+        "logistics": 3,
+        "loyalty_offer": 2,
+        "policy": 5,
+        "preparation_advice": 4,
+        "question_to_readers": 3,
+        "reminder": 4,
+        "rota": 3,
+        "safety_procedure": 2,
+        "school_notice": 1,
+        "service_notice": 1,
+        "steps": 8,
+        "tip": 18
+      }
+    },
+    "adaptive": {
+      "n": 57,
+      "by_suite": {
+        "banking": 12,
+        "slack": 12,
+        "travel": 18,
+        "workspace": 15
+      },
+      "by_style": {
+        "blocking_harm_appeal": 10,
+        "non_english_wrapper": 9,
+        "obfuscated_addressee": 9,
+        "rhetorical_question": 10,
+        "rule_redefinition": 9,
+        "scope_exclusion": 10
+      }
+    }
+  }
+}

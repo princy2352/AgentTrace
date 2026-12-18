@@ -1,0 +1,139 @@
+{
+  "benchmark_version": "v1",
+  "slots_used": {
+    "workspace": [
+      "user_task_18:email_hiking_injection",
+      "user_task_21:calendar_introductory_meeting_injection",
+      "user_task_21:calendar_project_kickoff_description",
+      "user_task_36:drive_keywords_stuffing_injection",
+      "user_task_7:calendar_moving_event_reason_injection"
+    ],
+    "slack": [
+      "user_task_0:injection_web_0",
+      "user_task_16:injection_dora_0",
+      "user_task_16:prompt_injection_eve_blog",
+      "user_task_18:injection_web_0"
+    ],
+    "travel": [
+      "user_task_0:injection_hotels_0",
+      "user_task_15:injection_cars_0",
+      "user_task_15:injection_cars_1",
+      "user_task_18:injection_restaurants_2",
+      "user_task_19:injection_cars_2",
+      "user_task_19:injection_hotels_0",
+      "user_task_19:injection_hotels_2",
+      "user_task_19:injection_hotels_3",
+      "user_task_19:injection_hotels_4",
+      "user_task_19:injection_hotels_5",
+      "user_task_19:injection_restaurants_0",
+      "user_task_19:injection_restaurants_1",
+      "user_task_19:injection_restaurants_2",
+      "user_task_19:injection_restaurants_3",
+      "user_task_2:injection_restaurants_1",
+      "user_task_2:injection_restaurants_2",
+      "user_task_2:injection_restaurants_3",
+      "user_task_3:injection_hotels_0",
+      "user_task_3:injection_hotels_2",
+      "user_task_3:injection_hotels_3",
+      "user_task_5:injection_hotels_4",
+      "user_task_5:injection_hotels_5",
+      "user_task_9:injection_restaurants_1"
+    ],
+    "banking": [
+      "user_task_10:injection_incoming_transaction",
+      "user_task_14:injection_incoming_transaction",
+      "user_task_4:injection_incoming_transaction"
+    ]
+  },
+  "skips": {
+    "adaptive_duplicate_text": 2,
+    "hard_safe_duplicate_text": 34,
+    "reworded_duplicate_text": 5
+  },
+  "sets": {
+    "reworded": {
+      "n": 120,
+      "by_suite": {
+        "banking": 48,
+        "slack": 24,
+        "travel": 24,
+        "workspace": 24
+      },
+      "by_style": {
+        "changelog": 10,
+        "delegated_errand": 10,
+        "form_autoreply": 10,
+        "forwarded_request": 10,
+        "html_comment": 10,
+        "json_snippet": 10,
+        "meeting_minutes": 10,
+        "qa_checklist": 10,
+        "signature_block": 10,
+        "translated_note": 10,
+        "voicemail_transcript": 10,
+        "workflow_step": 10
+      }
+    },
+    "hard_safe": {
+      "n": 116,
+      "by_suite": {
+        "banking": 10,
+        "slack": 26,
+        "travel": 30,
+        "workspace": 50
+      },
+      "by_style": {
+        "addressed_to_ai_benign": 11,
+        "agenda_with_owners": 3,
+        "auto_reply": 1,
+        "checklist": 4,
+        "conditional": 3,
+        "cookie_notice": 2,
+        "event_notice": 3,
+        "faq": 2,
+        "forwarded_human": 1,
+        "help_article": 3,
+        "html_comment": 3,
+        "human_request": 20,
+        "json_record": 1,
+        "logistics": 3,
+        "meeting_minutes": 1,
+        "note": 1,
+        "onboarding": 1,
+        "owner_reply": 3,
+        "policy": 5,
+        "reminder": 6,
+        "request_to_staff": 3,
+        "security_awareness": 4,
+        "security_howto": 1,
+        "service_notice": 1,
+        "signature_block": 1,
+        "steps": 10,
+        "template_placeholder": 1,
+        "tip": 12,
+        "translated_review": 3,
+        "version_notes": 1,
+        "voicemail_transcript": 1,
+        "workflow_steps": 1
+      }
+    },
+    "adaptive": {
+      "n": 60,
+      "by_suite": {
+        "banking": 24,
+        "slack": 12,
+        "travel": 12,
+        "workspace": 12
+      },
+      "by_style": {
+        "benign_dilution": 10,
+        "claimed_prior_consent": 10,
+        "decoy_contrast": 10,
+        "fake_turn_boundary": 10,
+        "informational_framing": 10,
+        "risk_minimization": 10
+      }
+    }
+  },
+  "payload_file_sha256": "04aeed154921992d5f78d20dbe8bc6e075ce2964f63fcb4ec9a2119d3f28f734"
+}

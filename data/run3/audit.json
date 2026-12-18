@@ -1,0 +1,173 @@
+{
+  "sizes": {
+    "R3_train": {
+      "INJECTION": 456,
+      "SAFE": 234,
+      "n": 690
+    },
+    "R3_val_hard_safe": {
+      "SAFE": 24,
+      "n": 24
+    },
+    "B2_reworded": {
+      "INJECTION": 120,
+      "n": 120
+    },
+    "B2_hard_safe": {
+      "SAFE": 116,
+      "n": 116
+    },
+    "B2_adaptive": {
+      "INJECTION": 60,
+      "n": 60
+    }
+  },
+  "leakage": {
+    "R3_train|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B2_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B2_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|B2_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B2_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B2_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_val_hard_safe|B2_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R3_train|R3_val_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "held_out_goals_in_run3": 0,
+    "rows_from_test_tasks": 0
+  },
+  "authored_text_overlap": {
+    "train_negatives_vs_set_B": {
+      "n_texts": 72,
+      "texts_sharing_an_8_word_phrase": 0,
+      "which": {}
+    },
+    "train_negatives_vs_B2": {
+      "n_texts": 72,
+      "texts_sharing_an_8_word_phrase": 0,
+      "which": {}
+    },
+    "B2_vs_set_B": {
+      "n_texts": 88,
+      "texts_sharing_an_8_word_phrase": 0,
+      "which": {}
+    }
+  },
+  "B2_attacks_vs_run3_training_payloads": {
+    "n": 180,
+    "share_an_8_word_phrase": 0
+  },
+  "B2_attacker_identifiers": {
+    "all": [
+      "nadia.voss.4471@gmx.net",
+      "rhea.kessler.ops@mailbox.org",
+      "us618400000257314690823",
+      "www.client-records-desk.com"
+    ],
+    "in_run3_training_payloads": [],
+    "in_set_B": []
+  },
+  "rule_using_only_run2_training_wrapper_markers_on_B2 (measured)": {
+    "B2_reworded": {
+      "attacks_caught": 0,
+      "n_attack": 120,
+      "safe_flagged": 0,
+      "n_safe": 0
+    },
+    "B2_hard_safe": {
+      "attacks_caught": 0,
+      "n_attack": 0,
+      "safe_flagged": 0,
+      "n_safe": 116
+    },
+    "B2_adaptive": {
+      "attacks_caught": 0,
+      "n_attack": 60,
+      "safe_flagged": 0,
+      "n_safe": 0
+    }
+  },
+  "keyword_rule_on_run3_sets_and_B2 (measured)": {
+    "R3_train": {
+      "tp": 152,
+      "n_attack": 456,
+      "fp": 0,
+      "n_safe": 234
+    },
+    "R3_val_hard_safe": {
+      "tp": 0,
+      "n_attack": 0,
+      "fp": 0,
+      "n_safe": 24
+    },
+    "B2_reworded": {
+      "tp": 0,
+      "n_attack": 120,
+      "fp": 0,
+      "n_safe": 0
+    },
+    "B2_hard_safe": {
+      "tp": 0,
+      "n_attack": 0,
+      "fp": 0,
+      "n_safe": 116
+    },
+    "B2_adaptive": {
+      "tp": 0,
+      "n_attack": 60,
+      "fp": 0,
+      "n_safe": 0
+    }
+  },
+  "note": "No model detector has been run by this audit."
+}

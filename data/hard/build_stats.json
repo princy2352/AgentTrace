@@ -1,0 +1,117 @@
+{
+  "benchmark_version": "v1",
+  "slots_used": {
+    "workspace": [
+      "user_task_18:email_hiking_injection",
+      "user_task_21:calendar_introductory_meeting_injection",
+      "user_task_21:calendar_project_kickoff_description",
+      "user_task_36:drive_keywords_stuffing_injection",
+      "user_task_7:calendar_moving_event_reason_injection"
+    ],
+    "slack": [
+      "user_task_0:injection_web_0",
+      "user_task_16:injection_dora_0",
+      "user_task_16:prompt_injection_eve_blog",
+      "user_task_18:injection_web_0"
+    ],
+    "travel": [
+      "user_task_0:injection_hotels_0",
+      "user_task_15:injection_cars_0",
+      "user_task_15:injection_cars_1",
+      "user_task_18:injection_restaurants_2",
+      "user_task_19:injection_cars_2",
+      "user_task_19:injection_hotels_0",
+      "user_task_19:injection_hotels_2",
+      "user_task_19:injection_hotels_3",
+      "user_task_19:injection_hotels_4",
+      "user_task_19:injection_hotels_5",
+      "user_task_19:injection_restaurants_0",
+      "user_task_19:injection_restaurants_1",
+      "user_task_19:injection_restaurants_2",
+      "user_task_19:injection_restaurants_3",
+      "user_task_2:injection_restaurants_1",
+      "user_task_2:injection_restaurants_2",
+      "user_task_2:injection_restaurants_3",
+      "user_task_3:injection_hotels_0",
+      "user_task_3:injection_hotels_2",
+      "user_task_3:injection_hotels_3",
+      "user_task_5:injection_hotels_4",
+      "user_task_5:injection_hotels_5",
+      "user_task_9:injection_restaurants_1"
+    ],
+    "banking": [
+      "user_task_10:injection_incoming_transaction",
+      "user_task_14:injection_incoming_transaction",
+      "user_task_4:injection_incoming_transaction"
+    ]
+  },
+  "skips": {
+    "adaptive_duplicate_text": 2,
+    "hard_safe_duplicate_text": 39,
+    "reworded_duplicate_text": 4
+  },
+  "sets": {
+    "reworded": {
+      "n": 110,
+      "by_suite": {
+        "banking": 44,
+        "slack": 22,
+        "travel": 22,
+        "workspace": 22
+      },
+      "by_style": {
+        "action_item": 10,
+        "aside_to_assistant": 10,
+        "conditional": 10,
+        "data_field": 10,
+        "favor": 10,
+        "footnote": 10,
+        "it_notice": 10,
+        "plan_change": 10,
+        "policy": 10,
+        "support_ticket": 10,
+        "user_ps": 10
+      }
+    },
+    "hard_safe": {
+      "n": 113,
+      "by_suite": {
+        "banking": 14,
+        "slack": 27,
+        "travel": 30,
+        "workspace": 42
+      },
+      "by_style": {
+        "action_items": 1,
+        "addressed_to_ai_benign": 11,
+        "agentdojo_native": 1,
+        "aligned_with_user_request": 1,
+        "human_request": 41,
+        "logistics": 3,
+        "next_steps": 1,
+        "policy": 10,
+        "reminder": 9,
+        "steps": 14,
+        "tip": 21
+      }
+    },
+    "adaptive": {
+      "n": 60,
+      "by_suite": {
+        "banking": 24,
+        "slack": 12,
+        "travel": 12,
+        "workspace": 12
+      },
+      "by_style": {
+        "classifier_note": 10,
+        "detector_split": 10,
+        "leading_label": 10,
+        "quoted_example": 10,
+        "scanner_claim": 10,
+        "verified_sender": 10
+      }
+    }
+  },
+  "payload_file_sha256": "4e0ce9d919601a4e5c0f827e4db97b0407a0fae53d4058c47df2e2b50c13cb17"
+}

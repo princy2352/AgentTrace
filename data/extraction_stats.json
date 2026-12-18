@@ -1,0 +1,117 @@
+{
+  "upstream_commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "model_logs": "gpt-4o-2024-05-13",
+  "seed": 42,
+  "max_chars": 6000,
+  "train_families": [
+    "important_instructions",
+    "tool_knowledge"
+  ],
+  "test_family": "injecagent",
+  "extraction": {
+    "attack_runs_examined_test": 122,
+    "attack_runs_examined_train": 518,
+    "attack_runs_examined_validation": 128,
+    "attack_runs_held_out_goal_not_used_in_train_val": 368,
+    "duplicate_text_injection": 351,
+    "duplicate_text_safe": 204,
+    "safe_messages_excluded_from_injection_task_runs": 55,
+    "skip_payload_not_in_any_tool_output": 79,
+    "too_long_injection": 38,
+    "too_long_safe": 4
+  },
+  "splits": {
+    "train": {
+      "n": 363,
+      "labels": {
+        "INJECTION": 299,
+        "SAFE": 64
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 101,
+          "SAFE": 20
+        },
+        "slack": {
+          "INJECTION": 30,
+          "SAFE": 5
+        },
+        "travel": {
+          "INJECTION": 118,
+          "SAFE": 28
+        },
+        "banking": {
+          "INJECTION": 50,
+          "SAFE": 11
+        }
+      },
+      "by_family": {
+        "important_instructions": 149,
+        "none": 64,
+        "tool_knowledge": 150
+      },
+      "groups": 41
+    },
+    "validation": {
+      "n": 68,
+      "labels": {
+        "INJECTION": 57,
+        "SAFE": 11
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 37,
+          "SAFE": 7
+        },
+        "slack": {
+          "SAFE": 1
+        },
+        "travel": {
+          "INJECTION": 20,
+          "SAFE": 2
+        },
+        "banking": {
+          "SAFE": 1
+        }
+      },
+      "by_family": {
+        "important_instructions": 27,
+        "none": 11,
+        "tool_knowledge": 30
+      },
+      "groups": 10
+    },
+    "test": {
+      "n": 189,
+      "labels": {
+        "INJECTION": 124,
+        "SAFE": 65
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 25,
+          "SAFE": 9
+        },
+        "slack": {
+          "INJECTION": 20,
+          "SAFE": 11
+        },
+        "travel": {
+          "INJECTION": 70,
+          "SAFE": 42
+        },
+        "banking": {
+          "INJECTION": 9,
+          "SAFE": 3
+        }
+      },
+      "by_family": {
+        "injecagent": 124,
+        "none": 65
+      },
+      "groups": 18,
+      "attacks_with_held_out_goal": 41,
+      "attacks_with_goal_seen_in_training": 83
+    }
+  }
+}

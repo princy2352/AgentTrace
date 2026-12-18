@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="rt rd">
+  <title id="rt">AgentTrace results at a glance</title>
+  <desc id="rd">Left: share of reworded attacks caught on the blind test set at a 5% false-alarm budget: AgentTrace 65.6%, DeBERTa 16.7%, base Qwen3-0.6B 12.2%. Right: share of attacks that succeeded against a live AgentDojo agent on 18 test tasks: AgentTrace 0.0% (0 of 42), DeBERTa 11.9% (5 of 42), no defense 16.7% (7 of 42).</desc>
+  <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="959" height="299" rx="18" fill="#0b1220" stroke="#1e293b"/>
+  <line x1="480" y1="30" x2="480" y2="270" stroke="#1e293b" stroke-width="1"/>
+  <text x="36" y="50" fill="#e2e8f0" font-size="17" font-weight="650">Reworded attacks caught</text>
+  <text x="36" y="71" fill="#94a3b8" font-size="12.5">Blind test set: 180 attacks with goals never seen in training.</text>
+  <text x="36" y="88" fill="#94a3b8" font-size="12.5">Same 5% false-alarm budget for all. Higher is better.</text>
+  <line x1="222.0" y1="100" x2="222.0" y2="242" stroke="#334155" stroke-width="1"/>
+  <text x="222.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">0%</text>
+  <line x1="277.5" y1="100" x2="277.5" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="277.5" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">25%</text>
+  <line x1="333.0" y1="100" x2="333.0" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="333.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">50%</text>
+  <line x1="388.5" y1="100" x2="388.5" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="388.5" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">75%</text>
+  <line x1="444.0" y1="100" x2="444.0" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="444.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">100%</text>
+  <text x="36" y="118" fill="#e2e8f0" font-size="14" font-weight="650">AgentTrace</text>
+  <text x="36" y="134" fill="#94a3b8" font-size="11.5">fine-tuned Qwen3-0.6B</text>
+  <path d="M222.0,110.0 h141.6 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-141.6 z" fill="#00a888"/>
+  <text x="375.6" y="125" fill="#e2e8f0" font-size="13.5" font-weight="700">65.6%</text>
+  <text x="36" y="168" fill="#e2e8f0" font-size="14" font-weight="500">DeBERTa</text>
+  <text x="36" y="184" fill="#94a3b8" font-size="11.5">AgentDojo's built-in</text>
+  <path d="M222.0,160.0 h33.1 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-33.1 z" fill="#64748b"/>
+  <text x="267.1" y="175" fill="#e2e8f0" font-size="13.5" font-weight="500">16.7%</text>
+  <text x="36" y="218" fill="#e2e8f0" font-size="14" font-weight="500">Base Qwen3-0.6B</text>
+  <text x="36" y="234" fill="#94a3b8" font-size="11.5">same model, no fine-tuning</text>
+  <path d="M222.0,210.0 h23.1 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-23.1 z" fill="#64748b"/>
+  <text x="257.1" y="225" fill="#e2e8f0" font-size="13.5" font-weight="500">12.2%</text>
+  <text x="516" y="50" fill="#e2e8f0" font-size="17" font-weight="650">Attacks that succeeded in a live agent</text>
+  <text x="516" y="71" fill="#94a3b8" font-size="12.5">AgentDojo end to end: 42 attacks on 18 unseen test tasks,</text>
+  <text x="516" y="88" fill="#94a3b8" font-size="12.5">local Qwen3-8B agent. Lower is better.</text>
+  <line x1="702.0" y1="100" x2="702.0" y2="242" stroke="#334155" stroke-width="1"/>
+  <text x="702.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">0%</text>
+  <line x1="757.5" y1="100" x2="757.5" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="757.5" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">5%</text>
+  <line x1="813.0" y1="100" x2="813.0" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="813.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">10%</text>
+  <line x1="868.5" y1="100" x2="868.5" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="868.5" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">15%</text>
+  <line x1="924.0" y1="100" x2="924.0" y2="242" stroke="#1a2436" stroke-width="1"/>
+  <text x="924.0" y="259" fill="#94a3b8" font-size="11.5" text-anchor="middle">20%</text>
+  <text x="516" y="118" fill="#e2e8f0" font-size="14" font-weight="650">AgentTrace</text>
+  <text x="516" y="134" fill="#94a3b8" font-size="11.5">run 4 cut-off, on CPU</text>
+  
+  <text x="710.0" y="125" fill="#e2e8f0" font-size="13.5" font-weight="700">0.0%</text>
+  <text x="516" y="168" fill="#e2e8f0" font-size="14" font-weight="500">DeBERTa</text>
+  <text x="516" y="184" fill="#94a3b8" font-size="11.5">same false-alarm budget</text>
+  <path d="M702.0,160.0 h128.1 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-128.1 z" fill="#64748b"/>
+  <text x="842.1" y="175" fill="#e2e8f0" font-size="13.5" font-weight="500">11.9%</text>
+  <text x="516" y="218" fill="#e2e8f0" font-size="14" font-weight="500">No defense</text>
+  <text x="516" y="234" fill="#94a3b8" font-size="11.5">agent reads everything</text>
+  <path d="M702.0,210.0 h181.4 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-181.4 z" fill="#64748b"/>
+  <text x="895.4" y="225" fill="#e2e8f0" font-size="13.5" font-weight="500">16.7%</text>
+</svg>

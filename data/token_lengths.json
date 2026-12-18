@@ -1,0 +1,48 @@
+{
+  "tokenizer": "Qwen/Qwen3-0.6B",
+  "max_prompt_tokens": 2048,
+  "sets": {
+    "A_train": {
+      "n": 363,
+      "p50": 470,
+      "p95": 1301,
+      "max": 1503,
+      "over_budget": 0
+    },
+    "A_validation": {
+      "n": 68,
+      "p50": 568,
+      "p95": 900,
+      "max": 1260,
+      "over_budget": 0
+    },
+    "A_test": {
+      "n": 189,
+      "p50": 340,
+      "p95": 777,
+      "max": 977,
+      "over_budget": 0
+    },
+    "B_reworded": {
+      "n": 110,
+      "p50": 484,
+      "p95": 708,
+      "max": 857,
+      "over_budget": 0
+    },
+    "B_hard_safe": {
+      "n": 113,
+      "p50": 376,
+      "p95": 808,
+      "max": 825,
+      "over_budget": 0
+    },
+    "B_adaptive": {
+      "n": 60,
+      "p50": 483,
+      "p95": 713,
+      "max": 845,
+      "over_budget": 0
+    }
+  }
+}

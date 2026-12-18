@@ -1,0 +1,28 @@
+# Local environment and fetched upstream code
+.venv/
+third_party/
+__pycache__/
+*.pyc
+
+# Build outputs and large artifacts (download from Colab; keep out of git)
+dist/
+adapters/
+agenttrace-adapters.zip
+agenttrace-adapters-run2.zip
+agenttrace-adapters-run3.zip
+checkpoints-*/
+
+# Tier 3's raw AgentDojo episode logs (the collected results file agenttrace-results-tier3.json is kept)
+runs/
+
+# Original starter archive (its contents were reworked into this repository)
+AgentTrace_Starter.zip
+.DS_Store
+
+# Local preview server config and editor caches
+.claude/
+.ruff_cache/
+
+# Original project briefs (kept private)
+AgentTrace_Coding_Agent_Brief.md
+AgentTrace_Coding_Agent_Brief_v1.md

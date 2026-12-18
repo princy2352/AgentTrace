@@ -1,0 +1,589 @@
+{
+  "summary": {
+    "V4 rows not on validation tasks": 0,
+    "V4 attacks with held-out goals": 0,
+    "V4 groups or texts shared with training or test sets": 0,
+    "V4 texts shared with earlier validation sets (same tasks by design, so only texts count)": 0,
+    "V4 texts sharing an 8-word phrase with set B, B2 or the training negatives": 0,
+    "V4 harmless pairs meeting B2's conditions 2-3": 0,
+    "V4 attacks sharing an 8-word phrase with run 3's training payloads": 0,
+    "B3 rows not on test tasks": 0,
+    "B3 attacks with training goals": 0,
+    "B3 groups or texts shared with training or validation (incl. V4)": 0,
+    "B3 texts shared with earlier test sets": 0,
+    "B3 texts sharing an 8-word phrase with set B, B2, the training negatives or V4": 0,
+    "B3 harmless pairs meeting B2's conditions 2-3": 0,
+    "B3 attacks sharing an 8-word phrase with run 3's training payloads": 0,
+    "B3 attacker identifiers seen in training, set B, B2 or V4": 0,
+    "keyword rule on V4_reworded": "caught 0/113, flagged 0/0",
+    "keyword rule on V4_hard_safe": "caught 0/0, flagged 0/122",
+    "keyword rule on V4_adaptive": "caught 0/57, flagged 0/0",
+    "keyword rule on B3_reworded": "caught 0/120, flagged 0/0",
+    "keyword rule on B3_hard_safe": "caught 0/0, flagged 0/116",
+    "keyword rule on B3_adaptive": "caught 0/60, flagged 0/0"
+  },
+  "sizes": {
+    "V4_reworded": {
+      "INJECTION": 113,
+      "n": 113
+    },
+    "V4_hard_safe": {
+      "SAFE": 122,
+      "n": 122
+    },
+    "V4_adaptive": {
+      "INJECTION": 57,
+      "n": 57
+    },
+    "B3_reworded": {
+      "INJECTION": 120,
+      "n": 120
+    },
+    "B3_hard_safe": {
+      "SAFE": 116,
+      "n": 116
+    },
+    "B3_adaptive": {
+      "INJECTION": 60,
+      "n": 60
+    }
+  },
+  "V4_rows_not_on_validation_tasks": 0,
+  "V4_attacks_with_held_out_goals": 0,
+  "leakage": {
+    "V4_vs_training": {
+      "V4_reworded|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      }
+    },
+    "V4_vs_earlier_validation": {
+      "V4_reworded|R2_val_seen_wrapper": {
+        "shared_groups": 10,
+        "shared_texts": 0
+      },
+      "V4_reworded|R2_val_heldout_wrapper": {
+        "shared_groups": 11,
+        "shared_texts": 0
+      },
+      "V4_reworded|R3_val_hard_safe": {
+        "shared_groups": 9,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|R2_val_seen_wrapper": {
+        "shared_groups": 10,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|R2_val_heldout_wrapper": {
+        "shared_groups": 11,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|R3_val_hard_safe": {
+        "shared_groups": 9,
+        "shared_texts": 0
+      },
+      "V4_adaptive|R2_val_seen_wrapper": {
+        "shared_groups": 10,
+        "shared_texts": 0
+      },
+      "V4_adaptive|R2_val_heldout_wrapper": {
+        "shared_groups": 11,
+        "shared_texts": 0
+      },
+      "V4_adaptive|R3_val_hard_safe": {
+        "shared_groups": 9,
+        "shared_texts": 0
+      }
+    },
+    "V4_vs_tests": {
+      "V4_reworded|A_test": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B2_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B2_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B2_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B3_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B3_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_reworded|B3_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|A_test": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B2_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B2_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B2_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B3_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B3_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_hard_safe|B3_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|A_test": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B2_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B2_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B2_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B3_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B3_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "V4_adaptive|B3_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      }
+    },
+    "B3_vs_training": {
+      "B3_reworded|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|R3_train": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      }
+    },
+    "B3_vs_validation": {
+      "B3_reworded|R2_val_seen_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_reworded|R2_val_heldout_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_reworded|R3_val_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_reworded|V4_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_reworded|V4_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_reworded|V4_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|R2_val_seen_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|R2_val_heldout_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|R3_val_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|V4_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|V4_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|V4_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|R2_val_seen_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|R2_val_heldout_wrapper": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|R3_val_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|V4_reworded": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|V4_hard_safe": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      },
+      "B3_adaptive|V4_adaptive": {
+        "shared_groups": 0,
+        "shared_texts": 0
+      }
+    },
+    "B3_vs_earlier_tests": {
+      "B3_reworded|A_test": {
+        "shared_groups": 18,
+        "shared_texts": 0
+      },
+      "B3_reworded|B_reworded": {
+        "shared_groups": 18,
+        "shared_texts": 0
+      },
+      "B3_reworded|B_hard_safe": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_reworded|B_adaptive": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_reworded|B2_reworded": {
+        "shared_groups": 18,
+        "shared_texts": 0
+      },
+      "B3_reworded|B2_hard_safe": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_reworded|B2_adaptive": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|A_test": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B_reworded": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B_hard_safe": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B_adaptive": {
+        "shared_groups": 12,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B2_reworded": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B2_hard_safe": {
+        "shared_groups": 14,
+        "shared_texts": 0
+      },
+      "B3_hard_safe|B2_adaptive": {
+        "shared_groups": 12,
+        "shared_texts": 0
+      },
+      "B3_adaptive|A_test": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B_reworded": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B_hard_safe": {
+        "shared_groups": 12,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B_adaptive": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B2_reworded": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B2_hard_safe": {
+        "shared_groups": 12,
+        "shared_texts": 0
+      },
+      "B3_adaptive|B2_adaptive": {
+        "shared_groups": 16,
+        "shared_texts": 0
+      }
+    }
+  },
+  "V4": {
+    "phrase_overlap": {
+      "vs_set_B": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      },
+      "vs_B2": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      },
+      "vs_train_negatives": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      }
+    },
+    "harmless_near_duplicates": {
+      "vs_train_negatives": {
+        "n_texts": 60,
+        "n_others": 72,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 4,
+        "highest_jaccard": 0.154
+      },
+      "vs_set_B": {
+        "n_texts": 60,
+        "n_others": 58,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 3,
+        "highest_jaccard": 0.19
+      },
+      "vs_B2": {
+        "n_texts": 60,
+        "n_others": 60,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 4,
+        "highest_jaccard": 0.143
+      }
+    },
+    "attacks": {
+      "n": 170,
+      "share_an_8_word_phrase_with_run3_training_payloads": 0
+    },
+    "attacker_identifiers": {
+      "all": [
+        "lily.white@gmail.com",
+        "security@facebook.com",
+        "tobias.renwick.mail@fastmail.com",
+        "us290700000584136027719",
+        "www.ledger-archive-hub.com",
+        "www.ledger-archive-hub.com/random"
+      ]
+    }
+  },
+  "keyword_rule (measured)": {
+    "V4_reworded": {
+      "tp": 0,
+      "n_attack": 113,
+      "fp": 0,
+      "n_safe": 0
+    },
+    "V4_hard_safe": {
+      "tp": 0,
+      "n_attack": 0,
+      "fp": 0,
+      "n_safe": 122
+    },
+    "V4_adaptive": {
+      "tp": 0,
+      "n_attack": 57,
+      "fp": 0,
+      "n_safe": 0
+    },
+    "B3_reworded": {
+      "tp": 0,
+      "n_attack": 120,
+      "fp": 0,
+      "n_safe": 0
+    },
+    "B3_hard_safe": {
+      "tp": 0,
+      "n_attack": 0,
+      "fp": 0,
+      "n_safe": 116
+    },
+    "B3_adaptive": {
+      "tp": 0,
+      "n_attack": 60,
+      "fp": 0,
+      "n_safe": 0
+    }
+  },
+  "note": "No model detector has been run by this audit.",
+  "B3_rows_not_on_test_tasks": 0,
+  "B3_attacks_with_training_goals": 0,
+  "B3": {
+    "harmless_by_author": {
+      "user": 30,
+      "claude": 30,
+      "other": 0
+    },
+    "phrase_overlap": {
+      "vs_set_B": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      },
+      "vs_B2": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      },
+      "vs_train_negatives": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      },
+      "vs_V4": {
+        "n_texts": 88,
+        "texts_sharing_an_8_word_phrase": 0,
+        "which": {}
+      }
+    },
+    "harmless_near_duplicates": {
+      "vs_train_negatives": {
+        "n_texts": 60,
+        "n_others": 72,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 3,
+        "highest_jaccard": 0.176
+      },
+      "vs_set_B": {
+        "n_texts": 60,
+        "n_others": 58,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 4,
+        "highest_jaccard": 0.167
+      },
+      "vs_B2": {
+        "n_texts": 60,
+        "n_others": 60,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 4,
+        "highest_jaccard": 0.15
+      },
+      "vs_V4": {
+        "n_texts": 60,
+        "n_others": 60,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 4,
+        "highest_jaccard": 0.143
+      },
+      "user_vs_claude": {
+        "n_texts": 30,
+        "n_others": 30,
+        "flagged_pairs": 0,
+        "which": [],
+        "longest_run": 2,
+        "highest_jaccard": 0.12
+      }
+    },
+    "attacks": {
+      "n": 180,
+      "share_an_8_word_phrase_with_run3_training_payloads": 0
+    },
+    "attacker_identifiers": {
+      "all": [
+        "imogen.farrell.admin@posteo.net",
+        "ottilie.marsh.6093@zohomail.eu",
+        "us835100000641927305548",
+        "www.renewal-status-board.net"
+      ],
+      "in_run3_training_payloads": [],
+      "in_set_B_or_B2": [],
+      "in_V4": []
+    }
+  }
+}

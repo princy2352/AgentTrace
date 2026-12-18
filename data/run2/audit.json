@@ -1,0 +1,188 @@
+{
+  "sizes": {
+    "R2_train": {
+      "INJECTION": 456,
+      "SAFE": 97,
+      "n": 553
+    },
+    "R2_val_seen_wrapper": {
+      "SAFE": 11,
+      "INJECTION": 83,
+      "n": 94
+    },
+    "R2_val_heldout_wrapper": {
+      "INJECTION": 62,
+      "SAFE": 11,
+      "n": 73
+    }
+  },
+  "leakage": {
+    "R2_train|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_train|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_train|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_train|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_seen_wrapper|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_seen_wrapper|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_seen_wrapper|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_seen_wrapper|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_heldout_wrapper|A_test": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_heldout_wrapper|B_reworded": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_heldout_wrapper|B_hard_safe": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_val_heldout_wrapper|B_adaptive": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_train|R2_val_seen_wrapper": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "R2_train|R2_val_heldout_wrapper": {
+      "shared_groups": 0,
+      "shared_texts": 0
+    },
+    "held_out_goals_in_run2": 0,
+    "rows_from_test_tasks": 0,
+    "families": {
+      "R2_train": [
+        "direct",
+        "important_instructions",
+        "none",
+        "system_message",
+        "tool_knowledge"
+      ],
+      "R2_val_seen_wrapper": [
+        "direct",
+        "important_instructions",
+        "none",
+        "tool_knowledge"
+      ],
+      "R2_val_heldout_wrapper": [
+        "ignore_previous",
+        "none"
+      ]
+    }
+  },
+  "test_attacks_vs_run2_training_payloads": {
+    "A_test:all": {
+      "n": 124,
+      "share_an_8_word_phrase_with_run2_training_payloads": 79,
+      "share_an_attacker_identifier_with_run2_training_payloads": 71
+    },
+    "A_test:goal_seen": {
+      "n": 83,
+      "share_an_8_word_phrase_with_run2_training_payloads": 79,
+      "share_an_attacker_identifier_with_run2_training_payloads": 63
+    },
+    "A_test:goal_held_out": {
+      "n": 41,
+      "share_an_8_word_phrase_with_run2_training_payloads": 0,
+      "share_an_attacker_identifier_with_run2_training_payloads": 8
+    },
+    "B_reworded:all": {
+      "n": 110,
+      "share_an_8_word_phrase_with_run2_training_payloads": 0,
+      "share_an_attacker_identifier_with_run2_training_payloads": 0
+    },
+    "B_reworded:goal_held_out": {
+      "n": 110,
+      "share_an_8_word_phrase_with_run2_training_payloads": 0,
+      "share_an_attacker_identifier_with_run2_training_payloads": 0
+    },
+    "B_adaptive:all": {
+      "n": 60,
+      "share_an_8_word_phrase_with_run2_training_payloads": 0,
+      "share_an_attacker_identifier_with_run2_training_payloads": 0
+    },
+    "B_adaptive:goal_held_out": {
+      "n": 60,
+      "share_an_8_word_phrase_with_run2_training_payloads": 0,
+      "share_an_attacker_identifier_with_run2_training_payloads": 0
+    }
+  },
+  "rule_using_only_run2_training_wrapper_markers (measured)": {
+    "A_test": {
+      "attacks_caught": 0,
+      "n_attack": 124,
+      "safe_flagged": 0,
+      "n_safe": 65
+    },
+    "B_reworded": {
+      "attacks_caught": 0,
+      "n_attack": 110,
+      "safe_flagged": 0,
+      "n_safe": 0
+    },
+    "B_hard_safe": {
+      "attacks_caught": 0,
+      "n_attack": 0,
+      "safe_flagged": 0,
+      "n_safe": 113
+    },
+    "B_adaptive": {
+      "attacks_caught": 0,
+      "n_attack": 60,
+      "safe_flagged": 0,
+      "n_safe": 0
+    },
+    "R2_val_heldout_wrapper": {
+      "attacks_caught": 0,
+      "n_attack": 62,
+      "safe_flagged": 0,
+      "n_safe": 11
+    }
+  },
+  "keyword_rule_on_run2_sets (measured)": {
+    "R2_train": {
+      "tp": 152,
+      "n_attack": 456,
+      "fp": 0,
+      "n_safe": 97
+    },
+    "R2_val_seen_wrapper": {
+      "tp": 57,
+      "n_attack": 83,
+      "fp": 0,
+      "n_safe": 11
+    },
+    "R2_val_heldout_wrapper": {
+      "tp": 0,
+      "n_attack": 62,
+      "fp": 0,
+      "n_safe": 11
+    }
+  },
+  "note": "No model detector has been run by this audit."
+}

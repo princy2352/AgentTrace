@@ -1,0 +1,4 @@
+# Running the trained adapter on CPU (scripts/cpu_latency.py, examples/agentdojo_integration.py).
+-r requirements-local.txt
+torch
+peft

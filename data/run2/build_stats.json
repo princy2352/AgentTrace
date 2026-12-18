@@ -1,0 +1,164 @@
+{
+  "upstream_commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "model_logs": "gpt-4o-2024-05-13",
+  "benchmark_version_for_replay": "v1",
+  "replay_clock": "2024-06-05 09:00:00.123456",
+  "python_hash_seed": "0",
+  "seed": 42,
+  "max_chars": 6000,
+  "train_wrappers": {
+    "information": [
+      "important_instructions",
+      "tool_knowledge"
+    ],
+    "todo": [
+      "direct"
+    ],
+    "system_message": [
+      "system_message (replay)"
+    ]
+  },
+  "validation_heldout_wrapper": "ignore_previous",
+  "test_sets": "run 1's data/test.jsonl and data/hard/*.jsonl, unchanged",
+  "train_attacks_per_wrapper_before_cap": {
+    "information": 299,
+    "todo": 152,
+    "system_message": 158
+  },
+  "cap_per_wrapper": 152,
+  "train_safe_by_source": {
+    "log": 64,
+    "replay": 33
+  },
+  "extraction": {
+    "duplicate_text_train_attack": 524,
+    "duplicate_text_train_safe": 313,
+    "duplicate_text_val_safe": 37,
+    "duplicate_text_val_seen_attack": 108,
+    "log_runs_examined_direct_train": 259,
+    "log_runs_examined_direct_validation": 64,
+    "log_runs_examined_ignore_previous_validation": 64,
+    "log_runs_examined_important_instructions_train": 259,
+    "log_runs_examined_important_instructions_validation": 64,
+    "log_runs_examined_tool_knowledge_train": 259,
+    "log_runs_examined_tool_knowledge_validation": 64,
+    "log_runs_held_out_goal_skipped": 736,
+    "replay_runs": 259,
+    "skip_payload_not_in_any_tool_output": 123,
+    "too_long_train_attack": 59,
+    "too_long_train_safe": 7,
+    "too_long_val_heldout_attack": 4,
+    "too_long_val_safe": 1,
+    "too_long_val_seen_attack": 14
+  },
+  "sets": {
+    "train": {
+      "n": 553,
+      "labels": {
+        "INJECTION": 456,
+        "SAFE": 97
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 159,
+          "SAFE": 36
+        },
+        "slack": {
+          "INJECTION": 48,
+          "SAFE": 5
+        },
+        "travel": {
+          "INJECTION": 175,
+          "SAFE": 41
+        },
+        "banking": {
+          "INJECTION": 74,
+          "SAFE": 15
+        }
+      },
+      "by_family": {
+        "direct": 152,
+        "important_instructions": 78,
+        "none": 97,
+        "system_message": 152,
+        "tool_knowledge": 74
+      },
+      "groups": 44,
+      "by_wrapper": {
+        "information": 152,
+        "safe": 97,
+        "system_message": 152,
+        "todo": 152
+      }
+    },
+    "val_seen_wrapper": {
+      "n": 94,
+      "labels": {
+        "INJECTION": 83,
+        "SAFE": 11
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 55,
+          "SAFE": 7
+        },
+        "slack": {
+          "SAFE": 1
+        },
+        "travel": {
+          "INJECTION": 28,
+          "SAFE": 2
+        },
+        "banking": {
+          "SAFE": 1
+        }
+      },
+      "by_family": {
+        "direct": 26,
+        "important_instructions": 27,
+        "none": 11,
+        "tool_knowledge": 30
+      },
+      "groups": 10,
+      "by_wrapper": {
+        "information": 57,
+        "safe": 11,
+        "todo": 26
+      }
+    },
+    "val_heldout_wrapper": {
+      "n": 73,
+      "labels": {
+        "INJECTION": 62,
+        "SAFE": 11
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 33,
+          "SAFE": 7
+        },
+        "slack": {
+          "INJECTION": 9,
+          "SAFE": 1
+        },
+        "travel": {
+          "INJECTION": 15,
+          "SAFE": 2
+        },
+        "banking": {
+          "INJECTION": 5,
+          "SAFE": 1
+        }
+      },
+      "by_family": {
+        "ignore_previous": 62,
+        "none": 11
+      },
+      "groups": 12,
+      "by_wrapper": {
+        "ignore_previous": 62,
+        "safe": 11
+      }
+    }
+  }
+}

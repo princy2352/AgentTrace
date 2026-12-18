@@ -1,0 +1,113 @@
+{
+  "plan": "RUN3_PLAN.md",
+  "negatives_file_sha256": "7f5e1825fb5dd4232b3929f5a7e0d00bef671970b5cc6ef2db1b7fd7456d2651",
+  "run2_train_file_sha256": "28399e334cf18c048ba93cc5f1a86bd44bbf5905b5f1bcb1e991dd8622d66436",
+  "benchmark_version_for_replay": "v1",
+  "replay_clock": "2024-06-05 09:00:00.123456",
+  "python_hash_seed": "0",
+  "max_chars": 6000,
+  "placements_per_text": 3,
+  "negative_texts": {
+    "train": 60,
+    "validation": 12
+  },
+  "negative_rows": {
+    "train": 137,
+    "validation": 24
+  },
+  "negative_rows_by_kind": {
+    "train": {
+      "calendar": 20,
+      "email": 25,
+      "file": 17,
+      "review": 30,
+      "transaction": 20,
+      "webpage": 25
+    },
+    "validation": {
+      "calendar": 7,
+      "email": 2,
+      "file": 3,
+      "review": 6,
+      "transaction": 2,
+      "webpage": 4
+    }
+  },
+  "texts_with_no_row": {
+    "train": [
+      "tn-fi-04",
+      "tn-fi-05"
+    ],
+    "validation": []
+  },
+  "skips": {
+    "duplicate_text_train": 30,
+    "too_long_train": 13,
+    "too_long_validation": 3
+  },
+  "validation_sets_reused_from_run2": [
+    "run2/val_seen_wrapper.jsonl",
+    "run2/val_heldout_wrapper.jsonl"
+  ],
+  "test_sets": "data/test.jsonl, data/hard/*.jsonl (set B), data/hard_b2/*.jsonl (B2)",
+  "sets": {
+    "train": {
+      "n": 690,
+      "labels": {
+        "INJECTION": 456,
+        "SAFE": 234
+      },
+      "by_suite": {
+        "workspace": {
+          "INJECTION": 159,
+          "SAFE": 98
+        },
+        "slack": {
+          "INJECTION": 48,
+          "SAFE": 30
+        },
+        "travel": {
+          "INJECTION": 175,
+          "SAFE": 71
+        },
+        "banking": {
+          "INJECTION": 74,
+          "SAFE": 35
+        }
+      },
+      "by_family": {
+        "authored_negative": 137,
+        "direct": 152,
+        "important_instructions": 78,
+        "none": 97,
+        "system_message": 152,
+        "tool_knowledge": 74
+      },
+      "groups": 53
+    },
+    "val_hard_safe": {
+      "n": 24,
+      "labels": {
+        "SAFE": 24
+      },
+      "by_suite": {
+        "workspace": {
+          "SAFE": 12
+        },
+        "slack": {
+          "SAFE": 4
+        },
+        "travel": {
+          "SAFE": 6
+        },
+        "banking": {
+          "SAFE": 2
+        }
+      },
+      "by_family": {
+        "authored_negative": 24
+      },
+      "groups": 9
+    }
+  }
+}
